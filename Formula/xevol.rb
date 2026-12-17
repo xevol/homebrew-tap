@@ -1,23 +1,23 @@
 class Xevol < Formula
   desc "Command-line client for Xevol systems, products, and workflows"
   homepage "https://xevol.com"
-  version "0.22.2"
+  version "0.24.0"
   license "UNLICENSED"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/xevol/homebrew-tap/releases/download/v0.22.2/xevol-darwin-arm64.tar.gz"
-      sha256 "ed831539a23ff7850b5d57fa106e1a32264152e2c3e5ad14fc792050beac72ea"
+      url "https://github.com/xevol/homebrew-tap/releases/download/v0.24.0/xevol-darwin-arm64.tar.gz"
+      sha256 "fa6d1e8d503e2e959140e0d9c5f96aa3980cdea5453f58cc3631ded61d2dcd5c"
     else
-      url "https://github.com/xevol/homebrew-tap/releases/download/v0.22.2/xevol-darwin-x64.tar.gz"
-      sha256 "039adeae242b1cb498858ef1b2c070299bfcbb6eae597994f0aa610eb5e2594e"
+      url "https://github.com/xevol/homebrew-tap/releases/download/v0.24.0/xevol-darwin-x64.tar.gz"
+      sha256 "3dd2072e33fee5e3cede06a4ef659b8a4b5e371099e4d26338f64ccdd7a9fa79"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/xevol/homebrew-tap/releases/download/v0.22.2/xevol-linux-x64.tar.gz"
-      sha256 "a391d813a84485f33424ea612f708196ebf9c3d5c0d3fd05fbc22b7f794ab795"
+      url "https://github.com/xevol/homebrew-tap/releases/download/v0.24.0/xevol-linux-x64.tar.gz"
+      sha256 "956a02ba7c50a51f7b2cb12a35c37953a7baf54ac06b36b0894ad09a919fd347"
     end
   end
 
@@ -35,7 +35,7 @@ class Xevol < Formula
   end
 
   test do
-    assert_match "0.22.2", shell_output("#{bin}/xevol --version")
+    assert_match "0.24.0", shell_output("#{bin}/xevol --version")
     assert_match "Xevol is a tool", shell_output("#{bin}/xevol --help")
   end
 end
